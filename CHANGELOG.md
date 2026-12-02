@@ -25,6 +25,7 @@ Each section shall contain a list of action items of the following format: `<bri
 
 ### Editorial Fixes
 - Clarified notes on the status of the IEEE 11073-10702 PKP standard ([#600](https://github.com/IHE/DEV.SDPi/issues/600))
+- Clarified that the Distributed Alarm System option is informative until IEEE 11073-10702 is finalized and published ([#602](https://github.com/IHE/DEV.SDPi/issues/602))
 
 ## [2.6.1] - 2026-10-14
 
