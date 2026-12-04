@@ -43,4 +43,12 @@ metalanguage - Extended BNF, 15 December 1996, available at https://standards.is
 
 The following bibliographic references include slide decks and recordings that are helpful in understanding these specifications.
 
-* [[[ref_ihe_eu_experience_2021_presentation_cooper_schlichting,IHE EU Experience-2021 IHE CA for MedTech Solutions]]] "IHE & IHE Catalyst: Advancing Interoperable MedTec Solutions with "Regulatory Submission Ready" Conformity Assessment", presentation by Todd Cooper and Dr. Stefan Schlichting, available at https://connectathon.ihe-europe.net/experience-sessions-2021-presentations[IHE Europe Experience 2021 Presentations web page].
+
+[%noheader]
+[%autowidth]
+[cols="1"]
+|===
+| *{standard_note}*: Previous releases of this standard identified public presentations that were helpful for understanding various aspects of the standard; however, they were over five years old.  Updated presentations are being identified and will be added to this "Presentations" section in a future release.
+|===
+
+
