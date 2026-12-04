@@ -38,7 +38,48 @@ NOTE: Italicized terms are also formally defined in the <<ref_iso_81001_1_2021>>
 
 NOTE: Strictly speaking, security includes cybersecurity, which is the sub-category of security in which the threats or unauthorized activities are of digital nature. Nevertheless, the semantic overlap is often so big that the terms are used interchangeably. Mostly the broader term is used. This interchangeability is not only present in this specification but also, for example, in the referenced <<ref_iso_81001_1_2021>> standard.
 
+
+=== Secure System Standards & Development
+
+The security focus of this <<vol2_appendix_c_security_management>> is a broad and constantly evolving topic with many details well beyond the scope of this standard.
+This includes the long list of standards that must be recognized and implemented by all stakeholders, often based on their legal jurisdiction or intended use and deployment context.
+Additionally, the processes by which interoperable device technology is developed and maintained once deployed, are as important as the controls that are implemented into the product implementations themselves.
+
+This SDPi standard provides for <<clause_integrating_ses>> sections throughout the document that identify specific Safety, Effectiveness and Security considerations for related elements of the specification.
+A comprehensive listing of the applicable cybersecurity and secure-product standards is beyond the scope of this document; however, the following items are helpful examples:
+
+. <<ref_iec_62304_2006>>  _Medical device software - Software life cycle processes_
+. <<ref_iec_62443_4_1_2018>>  _Security for industrial automation and control systems - Part 4-1: Secure product development lifecycle requirements_
+. <<ref_iec_81001_5_1_2021>>  _Health software and health IT systems safety, effectiveness and security - Part 5-1: Security — Activities in the product life cycle_
+. <<ref_imdrf_n60_2020>>  _Technical document - Principles and Practices for Medical Device Cybersecurity_
+. <<ref_iso_14971_2019>>  _Medical devices — Application of risk management to medical devices_
+
+Finally, it should be noted again that a given national or regional jurisdiction may have additional guidance that must be considered and supported by any implementation.
+The above items are recognized as international standards that often apply regardless of where a device or system is being deployed.
+
 === Extension:  Allow / Deny Lists
 
+[%noheader]
+[%autowidth]
+[cols="1"]
+|===
+
+a| *{standard_note}*:  This section is allocated to provide a possible location for the use of "allow / deny lists" by SDPi system impelmenters.
+If developed, this content will be added to a future release of this standard.
+
+|===
+
+
 === Extension:  PKI Certificate Management
+
+[%noheader]
+[%autowidth]
+[cols="1"]
+|===
+
+a| *{standard_note}*:  This section is allocated to contain the work in progress to define and extend PKI security certificate definition and use when the work is completed by the development.
+Related work is in progress within the IHE ITI committee for a profile labeled "*PKI - Certificate Lifecycle Management*".
+When that profile is completed, the SDPi standard will normatively reference that and update the specifications in this section.
+
+|===
 

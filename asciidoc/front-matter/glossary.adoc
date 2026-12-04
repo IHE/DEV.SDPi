@@ -22,6 +22,13 @@
 | <<ref_rfc_5905, NTPv4>>
 | Time
 
+| [[term_actor_integration_profile_profile_option,Actor - Integration Profile - Profile Option]] Actor - Integration Profile - Profile Option
+| A set of system implementation declarations that are used when determining what conformance criteria (e.g., test cases) should be utilized.  For example:  SOMDS_Provider + SDPi-P + Managed Discovery.
+|
+|[[acronym_aipo,AIPO]] AIPO
+|
+| Conformance
+
 | [[term_american_national_standards_institute,American National Standards Institute (ANSI)]] American National Standards Institute
 | The primary United States <<acronym_sdo>> recognition and facilitation organization.
 |

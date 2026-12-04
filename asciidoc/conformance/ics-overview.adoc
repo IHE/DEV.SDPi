@@ -1,6 +1,31 @@
 [#clause_sdpi_ics]
 == SDPi implementation conformity statements
 
+[%noheader]
+[cols="1"]
+|===
+a| *{standard_note}*: The current organization of this section will be reorganized in a subsequent release to support IHE *"<<acronym_aipo>>"* conformance:
+Actor + Integration Profile + Profile Option.
+Currently, only the requirements associated with individual actors are included in the conformance tables below.  For example, a SOMDS_Consumer or a SOMDS_Medical_Alert_Provider.
+
+An <<acronym_aipo>> example:
+[none]
+. *SOMDS_Provider + SDPi-P + Managed Discovery*
+
+or
+[none]
+. *SOMDS_DEC_Gateway + SDPi-R + Real Time Waveforms & Gateway Export Direction*
+
+In the second example, the two Profile Options are from the SDPi-P profile and the SOMDS_V2_Gateway grouped actor.
+Creating tables for these system implementation declarations will enable conformance testing to identify what needs to be determined.
+
+Additionally, a section for SDPi Use Case conformance criteria will also be added, enabling systems to show their readiness to support specific aspects of a given use case.
+The association of clinical systems / functions with technical systems and capabilities will lay the foundation for these new tables.
+Key issue to be resolved, though, is how to best correlate clinical and technical system actors.
+
+|===
+
+
 === General format
 
 Implementation conformity statements take the form of tables. Templates for these _ICS tables_
