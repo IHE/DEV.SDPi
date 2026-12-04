@@ -33,16 +33,20 @@ Information about the organization of IHE Technical Frameworks and Supplements a
 The current version of the IHE Devices Technical Framework can be found at https://profiles.ihe.net/DEV/[DEV Technical Framework].
 
 == Gemini Technical Framework Profile Standard
-[%noheader]
-[%autowidth]
-[cols="1"]
-|===
-a| *{standard_note}*:  This section will define this new type of standard:
-. Gemini - Joint effort between HL7 and IHE
-. Technical Framework - Specifying content per the IHE TF constructs (actors, transactions, content modules, volumes, etc.)
-. Profile - Includes both functionality-focused "integration profile" specifications, as well as normative referenced standard profiling (content selection and constraint)
-. Standard - a consensus standard that is developed in accordance with an accredited standards development process (e.g., ANSI accredited) and is on a track to become an international standard (e.g., via liaison from HL7 to ISO/TC 215 Health informatics).
-|===
+
+This document is the result of integrating specification elements from the two contributing organizations as well as those that are normatively referenced, and defines a new type of standard:
+
+- *Gemini* -- Joint development effort between HL7 and IHE
+
+- *Technical Framework* -- Specifying content per the IHE TF constructs (actors, transactions, content modules, volumes, etc.), organized across three volumes.
+See https://profiles.ihe.net/GeneralIntro/[IHE Technical Frameworks General Introduction] for more information.
+
+- *Profile* -- Specifies how use case-based integration challenges may be addressed selecting, constraining (removing optionality) and extending existing standards.
+
+- *Standard* -- A consensus standard that is developed in accordance with an accredited standards development process (e.g., in the U.S., ANSI accredited) and is on a track to become an international standard (e.g., via liaison from HL7 to ISO/TC 215 Health informatics).
+
+By utilizing the IHE Technical Framework organization, this standard can leverage the rich library of existing and emerging IHE profiles, as well as the IHE testing framework for device and system implementations.
+By utilizing the HL7 ANSI-accredited standards development process, this Gemini SDPi document has the same global stature as the standards that it normatively references.
 
 == General Technical Framework Organization
 [%noheader]
@@ -58,6 +62,7 @@ a| *{standard_note}*:  This section will explain the general organization and cl
 [cols="1"]
 |===
 a| *{standard_note}*:  This section will explain the general organization and clauses used in IHE technical frameworks, including references and pointers to TF-0 content.
+See reference added above to TF for Volume 0 General Introduction.
 |===
 
 === Section Numbering Conventions
@@ -78,15 +83,10 @@ This will include other options that were considered, as well as the unique emer
 |===
 
 == Export of Conformance Requirements
-[%noheader]
-[%autowidth]
-[cols="1"]
-|===
-a| *{standard_note}*:  Explantion of the conformance related requirements metadata into the JSON files contained in the exported-artifacts folder.
-Include a table with the file names and purpose, per what will be published in the profiles.IHE.net/DEV SDPi pages.
-|===
 
-Information automatically is extracted from the specifcation source files and published in a machine readible `json` format is summarized in <<forward_json_extracts>>
+Conformance-related requirements metadata is automatically extracted from the standard source files and published in a machine readable `json` format, contained in the exported-artifacts folder.
+
+<<forward_json_extracts>> provides a summarization of these exported files.
 
 [#forward_json_extracts]
 .Content exported from the specification
@@ -103,6 +103,12 @@ Information automatically is extracted from the specifcation source files and pu
 | `sdpi-requirements-deprecated.json` |  SDPi requirements  that have been deprecated
 | `sdpi-deprecated.json` |  Collection of all deprecated oids (including transactions and requirements)
 |===
+
+== Referenced Artifacts
+
+In order to better support SDPi standard implementations, provision has been made to include standard-external support files that are referenced from the standard proper but are ancillary to the normative specification itself.
+For example, in <<vol3>>, some device specializations may be supported by an eternal file that can be used for simulations, development tooling, or conformity assessment purposes.
+These files are persisted  in the _**referenced-artifacts**_ folder.
 
 include::standard-issues.adoc[]
 

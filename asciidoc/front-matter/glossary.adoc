@@ -22,6 +22,13 @@
 | <<ref_rfc_5905, NTPv4>>
 | Time
 
+| [[term_actor_integration_profile_profile_option,Actor - Integration Profile - Profile Option]] Actor - Integration Profile - Profile Option
+| A set of system implementation declarations that are used when determining what conformance criteria (e.g., test cases) should be utilized.  For example:  SOMDS_Provider + SDPi-P + Managed Discovery.
+|
+|[[acronym_aipo,AIPO]] AIPO
+|
+| Conformance
+
 | [[term_american_national_standards_institute,American National Standards Institute (ANSI)]] American National Standards Institute
 | The primary United States <<acronym_sdo>> recognition and facilitation organization.
 |
@@ -252,15 +259,15 @@
 | An approach to systems engineering where a single, highly integrated, executable model is created (often using OMG System's Modeling Language (e.g., <<ref_omg_sysml_2_0_spec>>), to capture all elements, from requirements to system components to Verification & Validation test cases.
 |
 | [[acronym_mbse,MBSE]] MBSE
-| See also <<acronym_ri>>, <<acronym_mc>> and <<acronym_rr>>
+| See also <<acronym_ri>>, <<acronym_mc>>
 | SES
 
 | [[term_model_centric,Model-Centric (MC)]] Model-Centric
 | An approach to systems specification that captures all information in a single model (e.g., using <<acronym_mbse>>), and from which "views" are generated to support all specification stakeholders and usages.
 elements, from requirements to system components to Verification & Validation test cases.  Note: The _model-centric_ approach replaces the traditional _document-centric_ approach.
-| [[acronym_ri_mc_rr,RI+MC+RR]] RI+MC+RR
+|
 | [[acronym_mc,MC]] MC
-| See also <<acronym_ri>> and <<acronym_rr>>
+| See also <<acronym_ri>>
 | SES
 
 | [[term_network_time_protocol,Network Time Protocol (NTP)]] Network Time Protocol
@@ -349,13 +356,6 @@ elements, from requirements to system components to Verification & Validation te
 |
 | Time
 
-| [[term_regulatory_ready,Regulatory Ready (RR)]] Regulatory Ready
-| For regulated medical device technology, integrating <<acronym_ses>> and <<acronym_ri>> content such that conformity assessment test reports may be directly included as supporting evidence in pre-market submissions to regulatory agencies.  It is part of the Requirements Interoperability + Model Centric + Regulatory Ready (<<acronym_ri_mc_rr>>) focus of the IHE Devices Technical Framework.
-| <<acronym_ri_mc_rr>>
-| [[acronym_rr,RR]] RR
-| See also <<acronym_ri>> and <<acronym_mc>>
-|
-
 | [[term_removable_subsystem,Removable Subsystem]] Removable Subsystem
 | A subsystem of a <<vol1_spec_sdpi_p_actor_somds_provider>> that can be attached to or removed from the <<vol1_spec_sdpi_p_actor_somds_provider>> and that is represented in the <<acronym_mdib>>.
 |
@@ -364,10 +364,10 @@ elements, from requirements to system components to Verification & Validation te
 |
 
 | [[term_requirements_interoperability,Requirements Interoperability (RI)]] Requirements Interoperability
-| The ability to specify the requirements of one specification in such a way that they can be connected with capabilities of other specifications.  It is part of the Requirements Interoperability + Model Centric + Regulatory Ready (RI+MC+RR) focus of the IHE Devices Technical Framework.
-| RI+MC+RR
+| The ability to specify the requirements of one specification in such a way that they can be connected with capabilities of other specifications.
+|
 | [[acronym_ri,RI]] RI
-| See also <<acronym_mc>> and <<acronym_rr>>
+| See also <<acronym_mc>>
 |
 
 | [[term_safe_effective_secure,Safe Effective & Secure (SES)]] Safe, Effective & Secure
