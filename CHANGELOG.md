@@ -14,15 +14,13 @@ The SDPi changelog shall not contain the following sections
 
 Each section shall contain a list of action items of the following format: `<brief one-sentence description of what has been done> (#<issue number & URL>).`
 
-## Unreleased (towards version 2.7)
+## [2.7.0] - 2026-12-07
 
 ### Added
 - Silent Point-of-Care (SPoC) Use Case to SDPi Use Cases Section ([#493](https://github.com/IHE/DEV.SDPi/issues/493))
 - Included security-related references in the Bibliography as well as the TF-2C appendix ([#582](https://github.com/IHE/DEV.SDPi/issues/582))
 - Clarification on the applicability scope of SDPi excluding home and community environments ([#583](https://github.com/IHE/DEV.SDPi/issues/583))
 - For SPoC, renamed DEV-41 & DEV-42 + Added placeholders for DEV-55 & DEV-56 ([#614](https://github.com/IHE/DEV.SDPi/issues/614))
-
-### Changes
 
 ### Editorial Fixes
 - Continued refactoring of the pre-standalone content of the document ([#575](https://github.com/IHE/DEV.SDPi/issues/575))

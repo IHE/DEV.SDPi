@@ -24,17 +24,17 @@
 // https://docs.asciidoctor.org/asciidoc/latest/attributes/unset-attributes/
 :markup-actor-transactions-table:
 
-:sdpi_milestone_publication: SDPi 2.6 Publication
-:sdpi_milestone_review: SDPi 2.6 Review
+:sdpi_milestone_publication: SDPi 2.7 Publication
+:sdpi_milestone_review: SDPi 2.7 Review
 
 :sdpi_version_major: 2
-:sdpi_version_minor: 6
-:sdpi_version_revision: 1
+:sdpi_version_minor: 7
+:sdpi_version_revision: 0
 :gemini_standard_sdpi_revision: {sdpi_version_major}.{sdpi_version_minor}.{sdpi_version_revision}
 :gemini_standard_sdpi_revision_short: {sdpi_version_major}.{sdpi_version_minor}
 :gemini_standard_sdpi_revision_date: {localdatetime}
 :gemini_standard_sdpi_revision_label: Standard for Trial Use
-:gemini_standard_sdpi_publication_month: October 14, 2026
+:gemini_standard_sdpi_publication_month: December 7, 2026
 :gemini_standard_sdpi_public_comment_submission_deadline: N/A
 
 // Oid, assigned by IHE-DEV, for the SDPi specification
@@ -126,7 +126,7 @@ These follow-on tasks will be addressed in a subsequent https://github.com/IHE/D
 a| *Gemini SDPi {gemini_standard_sdpi_revision_short} "Standalone" Standard -- Release & Drafting Notes*:
 
 === Release Note:
-This version of the SDPi {gemini_standard_sdpi_revision_short} Standard for Trial Use (HL7 STU) / Trial Implementation (IHE TI) standard is the 3rd release in 2026, continuing the objective to provide three to four releases each year that include both _incremental_ updates (e.g., editorial "fixes"), ballot comment resolutions (e.g., from HL7 ballot cycles), and additional capability enhancements.
+This version of the SDPi {gemini_standard_sdpi_revision_short} Standard for Trial Use (HL7 STU) / Trial Implementation (IHE TI) standard is the 4th release in 2026, continuing the objective to provide three to four releases each year that include both _incremental_ updates (e.g., editorial "fixes"), ballot comment resolutions (e.g., from HL7 ballot cycles), and additional capability enhancements.
 
 This Gemini SDPi {gemini_standard_sdpi_revision_short} release is separated into two separate documents:
 
@@ -137,9 +137,9 @@ The supplement includes all the rubric information needed for ultimately integra
 
 For this release, key changes include:
 
-1. Standalone SDPi - Editorial content update to the standard and supplement documents
-2. Resolution of first two comments from the HL7 SEPTEMBER 2026 Ballot
-3. Improvements to build artifactory
+1. Addition of the Silent Point-of-Care (SPoC) use case along with related mapping from the clinical to the relevant technical parts and transaction changes (Renamed DEV-41 and DEV-42. Added placeholders for DEV-55 and DEV-56). This forms the first basis for the envisaged IHE Connectathon Testing in 2027.
+2. First badge of resolved September 2026 HL7 ballot comments incorporated into the standard.
+3. "Standalone SDPi" - Continuation of editorial content updates to the standard document.
 
 All changes incorporated in a release are managed through Github Issues and reviewed Pull Requests.
 For a list of those related to this release, see
