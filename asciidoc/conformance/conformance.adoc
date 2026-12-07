@@ -27,7 +27,7 @@ include::ics-overview.adoc[]
 [%autowidth]
 [cols="1"]
 |===
-a| *{standard_note}*:  This sub-section will provide an overview of concepts of how requirements from normative references (e.g., the foundational ISO/IEEE 11073 SDC standards) are integrated into the metadata this SDPi standard and associated with SDPi requirements.
+a| *{standard_note}*:  This sub-section will provide an overview of concepts of how requirements from normative references (e.g., the foundational ISO/IEEE 11073 SDC standards) are integrated into the metadata of this SDPi standard and associated with SDPi requirements.
 
 NOTE:  The intention is for all requirements from a normative references to be identified in SDPi metadata; however, labeling will identify whether it is in scope for SDPi conformance our out of scope.
 This includes integration with SES clauses for requirements that are more documentation or process oriented.
