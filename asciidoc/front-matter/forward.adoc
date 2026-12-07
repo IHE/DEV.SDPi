@@ -107,7 +107,7 @@ Conformance-related requirements metadata is automatically extracted from the st
 == Referenced Artifacts
 
 In order to better support SDPi standard implementations, provision has been made to include standard-external support files that are referenced from the standard proper but are ancillary to the normative specification itself.
-For example, in <<vol3>>, some device specializations may be supported by an eternal file that can be used for simulations, development tooling, or conformity assessment purposes.
+For example, in <<vol3>>, some device specializations may be supported by an external file that can be used for simulations, development tooling, or conformity assessment purposes.
 These files are persisted  in the _**referenced-artifacts**_ folder.
 
 include::standard-issues.adoc[]
