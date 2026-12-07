@@ -64,7 +64,7 @@ The above items are recognized as international standards that often apply regar
 [cols="1"]
 |===
 
-a| *{standard_note}*:  This section is allocated to provide a possible location for the use of "allow / deny lists" by SDPi system impelmenters.
+a| *{standard_note}*:  This section is allocated to provide a possible location for the use of "allow / deny lists" by SDPi system implementers.
 If developed, this content will be added to a future release of this standard.
 
 |===
