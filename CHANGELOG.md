@@ -17,13 +17,18 @@ Each section shall contain a list of action items of the following format: `<bri
 ## [2.7.0] - 2026-12-07
 
 ### Added
-- Clarification on the applicability scope of SDPi excluding home and community environments ([#583](https://github.com/IHE/DEV.SDPi/issues/583))
 - Silent Point-of-Care (SPoC) Use Case to SDPi Use Cases Section ([#493](https://github.com/IHE/DEV.SDPi/issues/493))
+- Included security-related references in the Bibliography as well as the TF-2C appendix ([#582](https://github.com/IHE/DEV.SDPi/issues/582))
+- Clarification on the applicability scope of SDPi excluding home and community environments ([#583](https://github.com/IHE/DEV.SDPi/issues/583))
 - For SPoC, renamed DEV-41 & DEV-42 + Added placeholders for DEV-55 & DEV-56 ([#614](https://github.com/IHE/DEV.SDPi/issues/614))
 
 ### Editorial Fixes
+- Continued refactoring of the pre-standalone content of the document ([#575](https://github.com/IHE/DEV.SDPi/issues/575))
+- Refactored all document content related to "regulatory ready" ([#590](https://github.com/IHE/DEV.SDPi/issues/590))
+- Refactored all document content related to "regulatory" use of the standard ([#596](https://github.com/IHE/DEV.SDPi/issues/596))
 - Clarified notes on the status of the IEEE 11073-10702 PKP standard ([#600](https://github.com/IHE/DEV.SDPi/issues/600))
 - Clarified that the Distributed Alarm System option is informative until IEEE 11073-10702 is finalized and published ([#602](https://github.com/IHE/DEV.SDPi/issues/602))
+- Confirmed that the current split of this specification into a Standard part and a Supplement part should be maintained going forward ([#605](https://github.com/IHE/DEV.SDPi/issues/605))
 
 ## [2.6.1] - 2026-10-14
 

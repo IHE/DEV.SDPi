@@ -15,8 +15,20 @@ include::glossary.adoc[]
 |===
 a| *Editor's Note*:
 
-This section *_will provide_* a defined set of requirements terminology and metadata that is required in order to ensure consistency and processing / automation of requirements throughout the specification.
+
+
+|===
+
+
+[%noheader]
+[%autowidth]
+[cols="1"]
+|===
+a| *{standard_note}*:  This section *_will provide_* a defined set of requirements terminology and metadata that is required in order to ensure consistency and processing / automation of requirements throughout the specification.
 
 It is differentiated from the terms listed above in that it is specifically created to support the integration of formal requirements interoperability specification content; whereas, the IHE glossary provides general terminology more at the application level that is used throughout all IHE technical frameworks and profile specifications.
 
+Note that requirement types are defined in <<clause_sdpi_requirements_modeling_integration>>.
+Additionally, though, each of the normatively referenced standards may utilize their own requirement classification terms, in which case, they are described in the introduction to each standards' conformance tables in <<clause_sdpi_ics>.
 |===
+

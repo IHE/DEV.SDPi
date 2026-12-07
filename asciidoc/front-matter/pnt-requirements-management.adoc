@@ -5,12 +5,12 @@
 
 This standard includes a model-centric integration of requirements from multiple sources -- both within Gemini and from other <<acronym_sdo>>s -- enabling a new level of *requirements management* that provides new value to all stakeholders.  Also termed *_<<term_requirements_interoperability>>_*, innovative capabilities include:
 
-. Explicit linking of requirements from their definition to their satisfaction / utilization in defined _capabilities_;
+. Explicit linking of requirements from their definition -- including use cases --  to their satisfaction / utilization in defined _capabilities_;
 . Explicit linking of requirements from external sources (e.g., normative standards references) to where they are supported in the profile specification, either completely, partially, unsupported or out-of-scope;
 . Requirement "chains" -- sequences of requirement-capability links, including requirement-to-requirement and capability-to-capability -- that enable traceability from capability conformance testing to the multiple requirements that the function satisfies ;
 . Referenced standard _traceability_ and _coverage_ is enabled by this linkage from each requirement to testable interface capabilities;
 . Both <<acronym_ses>> and <<acronym_mdi>> standards are supported, enabling true <<acronym_ses_mdi>> integration;
-. Test reports and declarations of conformity can be created to support the needs of and increase the confidence of all stakeholders, from technology product developers, to public regulatory agencies, to system integrators, to healthcare delivery organizations that manage and use the systems, to patients who will directly benefit from improved healthcare and health!
+. Test reports and declarations of conformity can be created to support the needs of and increase the confidence of all stakeholders, from technology product developers, to public agencies, to system integrators, to healthcare delivery organizations that manage and use the systems, to patients who will directly benefit from improved healthcare and health!
 
 These combine to establish <<acronym_ri>> as the door to a new generation of truly "computable" specifications.
 
