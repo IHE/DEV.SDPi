@@ -2,21 +2,6 @@
 [#clause_conformance,sdpi_offset=clear]
 = Conformance
 
-[%noheader]
-[cols="1"]
-|===
-a| *{standard_note}*: A new Conformance clause has been proposed for this Gemini SDPi standard, which will provide a new home for the previous revision  1:B.2 Referenced Standards Conformance, and is a companion section to the summary listing that is provided in that refactored section now located in the References section.
-Note that additional content, such as Appendix 3:Z Implementation conformity statements may also be moved here.
-NOTE: There may be some technical issues with consolidating all the conformance content in this section of the document.
-
-
-REVIEWER QUESTIONS:
-
-. Comment on the value, or not, of moving all conformance-related content to this clause, and whether any additional sections should be added earlier in the document regarding identification (listing) of those normative references that will be included in this clause.
-
-|===
-
-
 // Overview of conformance to this SDPi standard
 [sdpi_offset=1]
 == Overview
@@ -42,7 +27,13 @@ include::ics-overview.adoc[]
 [%autowidth]
 [cols="1"]
 |===
-a| *{standard_note}*:  This section intentionally left blank for the current version, but is a placeholder for content that will be added in the future.
+a| *{standard_note}*:  This sub-section will provide an overview of concepts of how requirements from normative references (e.g., the foundational ISO/IEEE 11073 SDC standards) are integrated into the metadata of this SDPi standard and associated with SDPi requirements.
+
+NOTE:  The intention is for all requirements from a normative references to be identified in SDPi metadata; however, labeling will identify whether it is in scope for SDPi conformance our out of scope.
+This includes integration with SES clauses for requirements that are more documentation or process oriented.
+For example, a requirement may be determined as malformed and not ready for SDPi conformance, or it may be determined as excluded (e.g., disallowed or deprecated) from SDPi implementations.
+In all of these cases, though, the metadata associated with the requirement will be included in the ICS tables below.
+
 |===
 
 ////
@@ -56,7 +47,8 @@ a| *{standard_note}*:  This section intentionally left blank for the current ver
 [%autowidth]
 [cols="1"]
 |===
-a| *{standard_note}*:  This section intentionally left blank for the current version, but is a placeholder for content that will be added in the future.
+a| *{standard_note}*:  This section will provide an overview of how the specific ICS sections are organized.
+This will include a brief overview of how each standard labels or categorizes its requirement identifiers, especially since every standard does this in a slightly different way.
 |===
 
 ////
