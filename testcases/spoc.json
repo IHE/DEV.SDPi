@@ -1,0 +1,43 @@
+{
+  "$schema": "./schema/scenario.schema.json",
+  "useCase": "spoc",
+  "roles": {
+    "coordinator": {"actor": "somds_medical_alert_consumer", "profile": "SDPi-A", "options": ["distributed_alarm_system", "alert_delegation"], "count": "1"},
+    "device": {"actor": "somds_medical_alert_provider", "profile": "SDPi-A", "options": ["distributed_alarm_system", "alert_delegation"], "count": "1..*"}
+  },
+  "states": {
+    "md-lan-shared": {"description": "All devices communicate using a common MD LAN protocol."},
+    "coordinator-connected": {"at": "coordinator", "description": "One SPoC Coordinator, one ICU Dashboard and one Alert Annunciation Service are connected to the MD LAN."},
+    "devices-associated": {"description": "All devices report a device label, location or patient ID. The SPoC Coordinator is associated with a set of these device labels or locations."},
+    "das-established": {"description": "A DAS is established between the SPoC Coordinator and each device."},
+    "silent-mode-allowed": {"at": "device", "description": "Silent PoC mode is allowed at the device."},
+    "no-alarm-condition": {"at": "device", "description": "The device has not detected an alarm condition."},
+    "silent-mode-active": {"at": "device", "description": "The device is in Silent PoC mode."}
+  },
+  "technicalPreConditions": ["md-lan-shared", "coordinator-connected", "devices-associated"],
+  "scenarios": [
+    {
+      "scenario": 2,
+      "title": "Place a PoC in Silent Mode - No Active Alarms",
+      "given": ["das-established", "silent-mode-allowed", "no-alarm-condition"],
+      "establishes": ["silent-mode-active"],
+      "steps": [
+        {"kind": "action", "at": "coordinator", "description": "Initiate Silent PoC mode at the SPoC Coordinator."},
+        {"kind": "transaction", "transaction": "DEV-41", "initiator": "coordinator", "responder": "device"},
+        {"kind": "transaction", "transaction": "DEV-39", "message": "EpisodicAlertReport", "initiator": "device", "responder": "coordinator", "assertions": [
+          {"id": "a1", "on": "device", "description": "The device reports that it is in Silent PoC mode.",
+           "subjects": ["pm:AlertConditionDescriptor/pm:Type", "pm:AlertConditionState/@Presence"],
+           "verification": "The pm:AlertConditionState whose descriptor has pm:Type MDC_EVT_LOCAL_QUIET_MODE has @Presence 'true'."}
+        ]},
+        {"kind": "action", "at": "device", "description": "Cause an alarm condition at the device."},
+        {"kind": "transaction", "transaction": "DEV-39", "message": "EpisodicAlertReport", "initiator": "device", "responder": "coordinator", "assertions": [
+          {"id": "a2", "on": "device", "description": "The device sets every auditory alert signal of the alarm condition to off.",
+           "subjects": ["pm:AlertSignalState/@ActivationState", "pm:AlertSignalState/@Presence", "pm:AlertSignalDescriptor/@Manifestation", "pm:AlertSignalDescriptor/@ConditionSignaled"],
+           "verification": "Each pm:AlertSignalState whose descriptor has @Manifestation 'Aud' and @ConditionSignaled equal to the alarm condition's handle has @ActivationState 'Off' and @Presence 'Off'. An absent @Presence counts as 'Off'."}
+        ]},
+        {"kind": "inspect", "at": "coordinator", "id": "a3", "description": "The SPoC Coordinator annunciates the auditory alarm signal through the Alert Annunciation Service."},
+        {"kind": "inspect", "at": "device", "id": "a4", "description": "The device annunciates no auditory alarm signal."}
+      ]
+    }
+  ]
+}

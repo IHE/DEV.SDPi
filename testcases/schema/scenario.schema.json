@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://profiles.ihe.net/DEV/SDPi/testcases/schema/scenario.schema.json",
+  "title": "SDPi scenario test cases",
+  "description": "The test cases related to one SDPi use case. One test case tests one scenario of that use case.",
+  "type": "object",
+  "required": [
+    "useCase",
+    "roles",
+    "scenarios"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "useCase": {
+      "description": "The profile's use-case-id.",
+      "$ref": "#/$defs/id"
+    },
+    "roles": {
+      "description": "Key: a use case system / service type. Value: its AIPOs.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/id"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/roleDefinition"
+      }
+    },
+    "states": {
+      "description": "Named states of the system of roles.",
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/id"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/state"
+      }
+    },
+    "technicalPreConditions": {
+      "description": "The use case's technical pre-conditions.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/scenario"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "profileId": {
+      "description": "An id as used in the profile sources.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "description": "A name from 'roles'.",
+      "$ref": "#/$defs/id"
+    },
+    "requirement": {
+      "description": "One requirement, prefixed by its standard.",
+      "$ref": "#/$defs/text"
+    },
+    "roleDefinition": {
+      "type": "object",
+      "required": [
+        "actor",
+        "profile",
+        "count"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "description": "The actor-id.",
+          "$ref": "#/$defs/profileId"
+        },
+        "profile": {
+          "description": "The integration profile.",
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9-]*$"
+        },
+        "options": {
+          "description": "The profile-option-ids.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/profileId"
+          }
+        },
+        "count": {
+          "description": "How many systems play the role. A step or check that names the role applies to each of them.",
+          "type": "string",
+          "pattern": "^[0-9]+(\\.\\.([0-9]+|\\*))?$"
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "required": [
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "description": "The role the state belongs to.",
+          "$ref": "#/$defs/role"
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "scenario": {
+      "type": "object",
+      "required": [
+        "scenario",
+        "title",
+        "steps"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scenario": {
+          "description": "The scenario's number within the use case.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "description": "The scenario's sdpi_scenario.",
+          "$ref": "#/$defs/text"
+        },
+        "given": {
+          "description": "The scenario's 'Given' states, in addition to the technical pre-conditions.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "establishes": {
+          "description": "States that hold after the last step.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "steps": {
+          "description": "Ordered test steps.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/action"
+              },
+              {
+                "$ref": "#/$defs/transaction"
+              },
+              {
+                "$ref": "#/$defs/inspect"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "action": {
+      "description": "An operator or a tool acts at a role. The action is not a check.",
+      "type": "object",
+      "required": [
+        "kind",
+        "at",
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "action"
+        },
+        "at": {
+          "$ref": "#/$defs/role"
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "transaction": {
+      "description": "A profile transaction.",
+      "type": "object",
+      "required": [
+        "kind",
+        "transaction",
+        "initiator"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "transaction"
+        },
+        "transaction": {
+          "description": "The transaction-id.",
+          "type": "string",
+          "pattern": "^[A-Z]+-[0-9]+$"
+        },
+        "message": {
+          "description": "One message from the transaction's 'Messages' clause.",
+          "$ref": "#/$defs/text"
+        },
+        "initiator": {
+          "description": "The transaction's Initiator.",
+          "$ref": "#/$defs/role"
+        },
+        "responder": {
+          "description": "The transaction's Responder.",
+          "$ref": "#/$defs/role"
+        },
+        "expected": {
+          "description": "false: the specified transaction must not appear between the previous and the next step.",
+          "type": "boolean",
+          "default": true
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
+        "assertions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assertion"
+          }
+        }
+      }
+    },
+    "inspect": {
+      "description": "A manual check: a monitor inspects something perceivable at a role.",
+      "type": "object",
+      "required": [
+        "kind",
+        "at",
+        "id",
+        "description"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "inspect"
+        },
+        "at": {
+          "description": "The role the monitor inspects and judges.",
+          "$ref": "#/$defs/role"
+        },
+        "id": {
+          "description": "Unique within the scenario, shared with the assertion ids.",
+          "$ref": "#/$defs/id"
+        },
+        "description": {
+          "description": "The claim: one sentence that is true or false.",
+          "$ref": "#/$defs/text"
+        },
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        }
+      }
+    },
+    "assertion": {
+      "description": "A check on the messages of the transaction.",
+      "type": "object",
+      "required": [
+        "id",
+        "on",
+        "description",
+        "subjects"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "description": "Unique within the scenario, shared with the inspect step ids.",
+          "$ref": "#/$defs/id"
+        },
+        "on": {
+          "description": "The role the assertion judges.",
+          "$ref": "#/$defs/role"
+        },
+        "description": {
+          "description": "The claim: one sentence that is true or false.",
+          "$ref": "#/$defs/text"
+        },
+        "subjects": {
+          "description": "Everything in the messages the check depends on.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "verification": {
+          "description": "Clarifies: which elements count, what an absent or default value means, how to compare values.",
+          "$ref": "#/$defs/text"
+        },
+        "requirement": {
+          "$ref": "#/$defs/requirement"
+        }
+      }
+    }
+  }
+}
