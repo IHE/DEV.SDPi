@@ -14,6 +14,14 @@ The SDPi changelog shall not contain the following sections
 
 Each section shall contain a list of action items of the following format: `<brief one-sentence description of what has been done> (#<issue number & URL>).`
 
+## Unreleased - Anticipating 2.8.0
+
+### Added
+
+### Editorial Fixes
+- Standalone SDPi - Supplement - 2.0  ([#576](https://github.com/IHE/DEV.SDPi/issues/576))
+- Standalone SDPi - Standard - 3.0 ([#631](https://github.com/IHE/DEV.SDPi/issues/631)) 
+
 ## [2.7.0] - 2026-12-07
 
 ### Added
