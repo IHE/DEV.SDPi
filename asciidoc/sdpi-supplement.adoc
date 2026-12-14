@@ -103,22 +103,6 @@ ifeval::["{backend}" == "html5"]
 endif::[]
 
 
-[%noheader]
-[%autowidth]
-[cols="1"]
-|===
-a| *Gemini SDPi "Standalone" Supplement -- First Merge-to-Master Note*:
-
-Given the large number of files (100+) that have been modified as part of this "Standalone SDPi" effort, as well as the fact that after release 2.5.0 this is the only current active pull request branch, it was decided to go ahead and merge the current work to the DEV.SDPi GitHub Master branch.
-It is recognized that there is still significant work to be done to update the content of the standard, especially in the initial sections, so that they are complete, cohesive and read well for all stakeholders.
-These follow-on standard document tasks will be addressed in a subsequent https://github.com/IHE/DEV.SDPi/issues/575[DEV.SDPi Issue # 575 Standalone SDPi - 2.0].
-
-For this SDPi supplement specification document, though, additional review and trial use will be required to identify what additional work should be accomplished.
-Similarly that will be addressed in a follow-on DEV.SDPi issue when appropriate.
-
-|===
-
-
 
 [%noheader]
 [%autowidth]
