@@ -14,7 +14,7 @@ The SDPi changelog shall not contain the following sections
 
 Each section shall contain a list of action items of the following format: `<brief one-sentence description of what has been done> (#<issue number & URL>).`
 
-## Unreleased - Anticipating 2.8.0
+## Unreleased (towards version 2.8)
 
 ### Added
 
